@@ -92,7 +92,7 @@ let tx=0;addEventListener('touchstart',e=>tx=e.target.closest('#md,#menu')?null:
 show(0);
 // ===== slide 1: easter eggs =====
 let lg=0;$('#logo').onclick=()=>{lg++;toast(lg<5?'Tinggal '+(5-lg)+' ketukan lagi...':'');if(lg==5){lg=0;mid();md('EASTER EGG #1','Kamu menemukan catatan rahasia!',['Hai {pn}. Kalau kamu mengetuk logo ini lima kali, berarti kamu memang suka menjelajah. Itu salah satu hal yang kusuka darimu.','Pssst: aku sayang kamu, hari ini dan besok.'])}};
-let cb=0;$('#cut').onclick=e=>{const el=$('#cut');el.classList.remove('bn');void el.offsetWidth;el.classList.add('bn');cb++;burst(e.clientX,e.clientY,40);toast(['Kedip kedip 😉','Gemas sekali, ya.','Stroberi paling manis versi {pn}.'][cb%3])};
+let cb=0;$('#cut').onclick=e=>{const el=$('#cut');el.classList.remove('bn');void el.offsetWidth;el.classList.add('bn');setTimeout(()=>el.classList.remove('bn'),650);cb++;burst(e.clientX,e.clientY,40);toast(['Kedip kedip 😉','Gemas sekali, ya.','Stroberi paling manis versi {pn}.'][cb%3])};
 // ===== slide 2 =====
 $('#sts').innerHTML=C.stats.map((s,i)=>`<div class="st" data-i="${i}"><b>${T(s.n)}</b><small>${T(s.l)}</small></div>`).join('');
 $$('.st').forEach(s=>s.onclick=e=>{toast(C.stats[s.dataset.i].m);burst(e.clientX,e.clientY,20)});
