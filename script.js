@@ -114,14 +114,5 @@ $('#lm').onclick=()=>{mid();md('THE LAST MESSAGE','Untuk kamu, {pn}',C.finalNote
 setInterval(()=>{if(document.hidden)return;const h=document.createElement('span');h.className='fd';h.textContent=rnd(['✦','○','◇']);const d=8+Math.random()*6;h.style.cssText=`left:${Math.random()*100}%;font-size:${12+Math.random()*14}px;animation-duration:${d}s;--dx:${(Math.random()-.5)*100}px`;$('#fx').appendChild(h);setTimeout(()=>h.remove(),d*1000)},1000);
 addEventListener('pointerdown',e=>{if(e.target.closest('#ui,#md'))return;const p=document.createElement('span');p.className='pp';p.textContent=rnd(['✦','+','○']);p.style.left=e.clientX+'px';p.style.top=e.clientY+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),900)});
 const cur=$('#cur');addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';cur.classList.toggle('h',!!e.target.closest('button,.st,.bc,.rv,.rq,.ch,.fr,.ph3,.qt,.cut'))}});
-/* perbaikan: kartu alasan muat di HP & bisa di-scroll */
-.slide{overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch}
-.rvs{flex:1;min-height:0;overflow-y:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch}
-.rv{padding:8px 12px}
-.rv .s{font-size:9px;line-height:1.1}
-.rv h4{font-size:14px}
-.rv p{font-size:12px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.rv.on p{-webkit-line-clamp:unset;display:block}
-.rv .lg{display:block;-webkit-line-clamp:unset}
-.rv.on .lg{max-height:140px}
+
 @media(max-height:720px){h2{font-size:clamp(22px,6.8vw,29px)}.slide{gap:6px}.ch{padding:6px 12px;min-height:34px}.fin{font-size:clamp(20px,6.4vw,26px)}.slide .sub{font-size:12px!important;line-height:1.45}.btn{min-height:44px;padding:11px 24px}}
