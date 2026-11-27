@@ -51,7 +51,7 @@ const SL=[
 ];
 const H=[];
 H.push(`<span class="chip r" style="--i:0">${N*365} DAYS OF US</span>
-<div class="hr r" style="--i:1"><div class="stp"></div><h1>${NW}<br>${N>1?'YEARS.':'YEAR.'}<br>STILL YOU.</h1><img class="cut" id="cut" src="${C.photos.cover}" alt=""></div>
+<div class="hr r" style="--i:1"><div class="stp"></div><h1>${NW}<br>${N>1?'YEARS.':'YEAR.'}<br>STILL YOU.</h1><img class="cut" id="cut" src="${C.photos.cover}" width="529" height="640" alt=""></div>
 <p class="hi r" style="--i:2">Hi, my favorite person.</p>
 <p class="lead r" style="--i:3">Satu tahun mungkin terdengar seperti waktu yang sederhana bagi sebagian orang. Namun, bagiku, ada begitu banyak cerita yang berhasil kita kumpulkan di dalamnya. Ada tawa, percakapan panjang, hal-hal kecil, dan berbagai momen yang membuatku semakin mengenalmu. Dan setelah semua itu, aku masih ingin memilih orang yang sama: kamu.</p>
 <button class="btn r" id="go" style="--i:4">EXPLORE OUR STORY ♡</button>`.replace('Satu tahun mungkin','Satu tahun mungkin'));
